@@ -1,0 +1,10 @@
+开发包     版本       文件名                   下载地址
+-----------------------------------------------------------------------------------------------
+BLAS                  blas.tgz                 http://www.netlib.org/blas/
+lapack     3.2.2      lapack.tgz               http://www.netlib.org/lapack/#_previous_release
+ATLAS      3.8.4      atlas3.8.4.tar.bz2       http://sourceforge.net/projects/math-atlas/files/Stable/
+NumPy      1.7.1      numpy-1.7.1.tar.gz       https://pypi.python.org/pypi/numpy
+SciPy      0.12.0     scipy-0.12.0.tar.gz      https://pypi.python.org/pypi/scipy
+Theano     0.6.0      Theano-0.6.0rc3.tar.gz   http://deeplearning.net# /software/theano/#download
+
+
